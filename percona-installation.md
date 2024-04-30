@@ -8,6 +8,7 @@ wget -qO - https://www.percona.com/get/pmm | /bin/bash
 
 ### CREATE USER DB MYSQL ###
 CREATE USER 'pmm'@'127.0.0.1' IDENTIFIED BY '<your_password>' WITH MAX_USER_CONNECTIONS 10;
+
 GRANT SELECT, PROCESS, REPLICATION CLIENT, RELOAD, BACKUP_ADMIN ON *.* TO 'pmm'@'127.0.0.1';
 
 ### INSTALL PERCONA-AGENT ###
